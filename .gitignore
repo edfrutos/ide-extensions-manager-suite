@@ -1,0 +1,215 @@
+# =============================================================================
+# IDE Extensions Manager - .gitignore
+# =============================================================================
+# Previene la subida de información personal y archivos temporales al repositorio
+
+# =============================================================================
+# CONFIGURACIÓN PERSONAL Y DATOS SENSIBLES
+# =============================================================================
+
+# Configuración personal del usuario (puede contener rutas personales)
+.ide_extensions_config
+*_personal_config*
+user_config.*
+personal_settings.*
+
+# Archivos de backup de extensiones (contienen extensiones personales del usuario)
+*_extensions_backup/
+*.backup
+*backup*.txt
+*backup*.json
+.editor_extensions_backup/
+backup_*/
+
+# Listas de extensiones personales generadas
+extensions_list_personal.*
+my_extensions.*
+personal_extensions.*
+*_personal_extensions.*
+
+# =============================================================================
+# ARCHIVOS TEMPORALES Y LOGS
+# =============================================================================
+
+# Archivos temporales del sistema
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs del sistema y aplicaciones
+*.log
+logs/
+*.log.*
+temp_*.log
+error_*.log
+install_*.log
+sync_*.log
+debug_*.log
+
+# Archivos temporales de los scripts
+/tmp/
+temp/
+*_temp.*
+*_temp/
+*.tmp
+*.temp
+*_current.txt
+*_temp.txt
+
+# =============================================================================
+# ARCHIVOS ESPECÍFICOS DE IDES
+# =============================================================================
+
+# Archivos temporales de VSCode
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+.vscode/extensions.json
+.vscode/c_cpp_properties.json
+.vscode/*.code-workspace
+
+# Archivos temporales de otros IDEs
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos de configuración local de IDEs
+trae_config.yaml
+trae_config.json
+windsurf_config.*
+kiro_config.*
+cursor_config.*
+antigravity_config.*
+
+# =============================================================================
+# ARCHIVOS DE DESARROLLO Y TESTING
+# =============================================================================
+
+# Archivos de test locales
+test_*
+*_test.*
+testing/
+tests_personal/
+
+# Scripts de prueba personales
+my_test.*
+personal_test.*
+local_test.*
+
+# Resultados de testing
+test_results/
+*.test_output
+testing_*.log
+
+# =============================================================================
+# BACKUPS Y VERSIONES ANTERIORES
+# =============================================================================
+
+# Backups automáticos
+*.bak
+*.backup
+*_backup
+backup_*
+*.orig
+*.old
+
+# Versiones anteriores
+*_old.*
+*_previous.*
+*.v[0-9]*
+version_*/
+
+# =============================================================================
+# ARCHIVOS ESPECÍFICOS DEL PROYECTO
+# =============================================================================
+
+# Scripts modificados personalmente (para evitar conflictos)
+*_personal.sh
+*_custom.sh
+*_modified.sh
+personal_*/
+
+# Listas de extensiones específicas del usuario
+my_*.md
+personal_*.md
+custom_extensions_*.md
+
+# Configuraciones de shell personales que puedan crearse
+.bashrc_additions
+.zshrc_additions
+shell_config_additions.*
+
+# =============================================================================
+# DATOS GENERADOS EN RUNTIME
+# =============================================================================
+
+# Archivos de estado
+*.state
+*.status
+last_run.*
+current_state.*
+
+# Archivos de caché
+cache/
+*.cache
+.cache/
+
+# Archivos de lock
+*.lock
+.lock
+*.pid
+
+# =============================================================================
+# ARCHIVOS DE SISTEMA ESPECÍFICOS
+# =============================================================================
+
+# macOS
+.AppleDouble
+.LSOverride
+Icon
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# =============================================================================
+# NOTAS IMPORTANTES
+# =============================================================================
+# 
+# Este .gitignore está diseñado para:
+# 1. Proteger información personal del usuario
+# 2. Evitar subir backups de extensiones personales
+# 3. Mantener el repositorio limpio de archivos temporales
+# 4. Prevenir conflictos con configuraciones locales
+# 
+# Los archivos core del proyecto SÍ deben incluirse:
+# - *.sh (todos los scripts)
+# - *.md (documentación)
+# - config.sh (configuración base, sin personalización)
+# 
+# =============================================================================
